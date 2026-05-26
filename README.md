@@ -1,4 +1,4 @@
-A local-first, double-click-to-run Retrieval-Augmented Generation (RAG) platform
+A local-first, One Step Retrieval-Augmented Generation (RAG) platform
 implementing the **Bronze → Silver → Gold medallion architecture** with multiple
 retrieval strategies, guardrails, evaluation, and an enterprise-style dashboard
 UI. Designed to run on a single laptop with no external infrastructure, while
